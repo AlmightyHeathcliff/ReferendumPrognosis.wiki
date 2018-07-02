@@ -39,4 +39,4 @@ Some of the insights from a small use case of this project, ReferendumPrognosis.
 
 
 
-Anf there's much more... Visit nkromin.pythonanywhere.com for more analysis and visualization part of this project.
+And there's much more... Visit nkromin.pythonanywhere.com for more analysis and visualization part of this project.
